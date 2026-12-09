@@ -1,0 +1,38 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package github;
+
+import java.util.Scanner;
+
+/**
+ *
+ * @author Propriétaire
+ */
+public class GitHub {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        // TODO code application logic here
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Quel est votre prénom ?");
+        String nom = sc.nextLine();
+
+        System.out.println("Quel est votre âge ?");
+        int age = sc.nextInt();
+
+        System.out.println("Que voulez-vous travailler aujourd'hui ?");
+        int v;
+        do {
+            System.out.println("Tapez 0 pour les multiplications ou 1 pour les additions :");
+            v = sc.nextInt();
+        } while (v != 0 && v != 1);
+
+        Joueur joueur = new Joueur(nom, age, v);
+    }
+    
+}
