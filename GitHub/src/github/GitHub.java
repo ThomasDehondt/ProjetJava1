@@ -19,10 +19,10 @@ public class GitHub {
         // TODO code application logic here
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Quel est votre prénom ?");
+        System.out.println("Quel est votre prenom ?");
         String nom = sc.nextLine();
 
-        System.out.println("Quel est votre âge ?");
+        System.out.println("Quel est votre age ?");
         int age = sc.nextInt();
 
         System.out.println("Que voulez-vous travailler aujourd'hui ?");
@@ -32,7 +32,8 @@ public class GitHub {
             v = sc.nextInt();
         } while (v != 0 && v != 1);
 
-        Joueur joueur = new Joueur(nom, age, v);
+        Joueur j1 = new Joueur(nom, age, v);
+        j1.addition();
     }
     
 }
