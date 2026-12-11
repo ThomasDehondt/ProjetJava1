@@ -49,4 +49,23 @@ public class Joueur {
         }while(!arrete.equals("oui"));
         
     }
+    public void multiplication(){
+        String arrete="non";
+        Random r = new Random();
+        Scanner sc=new Scanner(System.in);
+         do{int x = r.nextInt(100);
+           int y = r.nextInt(100);
+           System.out.println("Combien font " + x + " * " + y + " ?");
+           int resultat=sc.nextInt();
+           sc.nextLine();
+           if (resultat == x *y) {
+            System.out.println("Correct !");
+        } else {
+            System.out.println("Incorrect, la reponse est " + (x*y));
+        }
+         System.out.print("Volez vous arreter?(oui/non)");
+         arrete=sc.nextLine();
+            
+        }while(!arrete.equals("oui"));
+    }
 }

@@ -27,13 +27,19 @@ public class GitHub {
 
         System.out.println("Que voulez-vous travailler aujourd'hui ?");
         int v;
+        String change="non";
+        
         do {
             System.out.println("Tapez 0 pour les multiplications ou 1 pour les additions :");
             v = sc.nextInt();
         } while (v != 0 && v != 1);
-
         Joueur j1 = new Joueur(nom, age, v);
-        j1.addition();
+        
+        if(v==1){
+            j1.addition();
+        }else{j1.multiplication();}
+            
+        }
     }
     
-}
+
