@@ -4,8 +4,7 @@
  */
 package github;
 
-import static java.lang.Math.random;
-import static java.lang.StrictMath.random;
+
 import java.util.Random;
 import java.util.Scanner;
 
