@@ -28,10 +28,10 @@ public class Joueur {
             this.categorieChoisie = this.categorie[0];
         }
     }
-    public void addition(){
+    public void addition(Scanner sc){
         String arrete="non";
         Random r = new Random();
-        Scanner sc=new Scanner(System.in);
+        
         do{int x = r.nextInt(100);
            int y = r.nextInt(100);
            System.out.println("Combien font " + x + " + " + y + " ?");
@@ -48,10 +48,10 @@ public class Joueur {
         }while(!arrete.equals("oui"));
         
     }
-    public void multiplication(){
+    public void multiplication(Scanner sc){
         String arrete="non";
         Random r = new Random();
-        Scanner sc=new Scanner(System.in);
+        
          do{int x = r.nextInt(100);
            int y = r.nextInt(100);
            System.out.println("Combien font " + x + " * " + y + " ?");

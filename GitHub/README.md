@@ -1,6 +1,7 @@
 Contexte du projet
-Ce projet a été conçue pour permettre à un utilisateur de s'entraîner au calcul mental.
-Il nous permet de découvrir par ailleurs github et git.
+Ce projet a été conçue pour permettre à un utilisateur de s'entraîner au calcul mental,
+tout en offrant l'occasion de découvrir Git et GitHub..Pour jouer, il suffit de saisir son pseudo et son âge. 
+La partie peut ensuite commencer : tapez 0 pour l'addition ou 1 pour la multiplication.
 
 Objectifs 
 Manipuler et découvrir l'application git et github

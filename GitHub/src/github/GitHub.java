@@ -24,22 +24,32 @@ public class GitHub {
 
         System.out.println("Quel est votre age ?");
         int age = sc.nextInt();
+        sc.nextLine();
+        String joue = "oui";
 
-        System.out.println("Que voulez-vous travailler aujourd'hui ?");
-        int v;
-        String change="non";
-        
         do {
-            System.out.println("Tapez 0 pour les multiplications ou 1 pour les additions :");
-            v = sc.nextInt();
-        } while (v != 0 && v != 1);
-        Joueur j1 = new Joueur(nom, age, v);
-        
-        if(v==1){
-            j1.addition();
-        }else{j1.multiplication();}
-            
-        }
-    }
-    
+            System.out.println("Voulez vous jouer (oui/non)?");
+            joue = sc.nextLine();
+            if (joue.equals("non")) {
+                break;
+            }
+            System.out.println();
+            System.out.println("Que voulez-vous travailler aujourd'hui ?");
+            int v;
+            String change = "non";
 
+            do {
+                System.out.println("Tapez 0 pour les multiplications ou 1 pour les additions :");
+                v = sc.nextInt();
+            } while (v != 0 && v != 1);
+            Joueur j1 = new Joueur(nom, age, v);
+
+            if (v == 1) {
+                j1.addition(sc);
+            } else {
+                j1.multiplication(sc);
+            }
+
+        } while (!joue.equals("non"));
+    }
+}
